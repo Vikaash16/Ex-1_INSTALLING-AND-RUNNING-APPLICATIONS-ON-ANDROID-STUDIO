@@ -293,7 +293,6 @@ public class MainActivity extends AppCompatActivity {
 <img width="1917" height="1145" alt="image" src="https://github.com/user-attachments/assets/b7564896-297d-41ea-8566-6e118362abd6" />
 
 
-<img width="952" height="612" alt="image" src="https://github.com/user-attachments/assets/24ccd9f8-6af1-4050-bf4f-91f011635ca5" />
 
 
 
